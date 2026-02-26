@@ -1,0 +1,43 @@
+# 🔹 Virtual Environment
+venv/
+.env/
+ENV/
+env/
+venv
+
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+*.cover
+
+# 🔹 Environment Variables
+.env
+.env.*
+
+# 🔹 Logs
+*.log
+
+# 🔹 SQLite Database
+*.sqlite3
+*.db
+
+# 🔹 VS Code
+.vscode/
+
+# 🔹 PyCharm
+.idea/
+
+# 🔹 Mac
+.DS_Store
+
+# 🔹 Build files
+build/
+dist/
+*.egg-info/
+
+# 🔹 Coverage
+.coverage
+htmlcov/
